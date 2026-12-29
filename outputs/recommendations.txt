@@ -1,0 +1,18 @@
+Because you liked 'Inception', you may like:
+  - Shutter Island (similarity 0.305)
+  - Gravity (similarity 0.279)
+  - The Dark Knight (similarity 0.21)
+  - Interstellar (similarity 0.178)
+  - Avengers Endgame (similarity 0.136)
+Because you liked 'Titanic', you may like:
+  - La La Land (similarity 0.644)
+  - Dangal (similarity 0.069)
+  - Interstellar (similarity 0.069)
+  - 3 Idiots (similarity 0.065)
+  - Baahubali (similarity 0.058)
+Because you liked 'Toy Story', you may like:
+  - Coco (similarity 0.608)
+  - Finding Nemo (similarity 0.554)
+  - 3 Idiots (similarity 0.302)
+  - Dangal (similarity 0.16)
+  - Avengers Endgame (similarity 0.123)
